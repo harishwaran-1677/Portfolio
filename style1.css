@@ -1,0 +1,63 @@
+.project-card {
+  background: rgba(255 255 255 / 0.15);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 2px solid transparent;
+  color: #eee;
+  cursor: pointer;
+}
+
+.project-card h3 {
+  color: var(--clr);
+  margin-bottom: 0.7rem;
+  text-shadow: 0 0 6px var(--clr);
+  transition: color 0.3s ease;
+}
+
+.project-card p {
+  flex-grow: 1;
+  font-size: 1rem;
+  line-height: 1.4;
+  margin-bottom: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.project-card:hover {
+  background: var(--clr);
+  color: #fff;
+  box-shadow: 0 8px 30px var(--clr);
+  border-color: #fff;
+  transform: translateY(-8px) scale(1.05);
+}
+
+.project-card:hover h3,
+.project-card:hover p {
+  color: #fff;
+}
+
+/* Keep the button styling */
+.project-card .btn {
+  align-self: start;
+  background: #fff;
+  color: var(--clr);
+  font-weight: 700;
+  padding: 0.6rem 1.2rem;
+  border-radius: 50px;
+  box-shadow: 0 4px 15px #fffaaa;
+  border: none;
+  transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.project-card .btn:hover,
+.project-card .btn:focus {
+  background: #ffd93d;
+  color: #333;
+  box-shadow: 0 6px 25px #ffd93dff;
+  transform: scale(1.05);
+  outline: none;
+}
